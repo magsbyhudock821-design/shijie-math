@@ -1,0 +1,9 @@
+{
+  "name": "shijie-math-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "拾阶 · 数学帮手（纯数学图谱溯源 + DeepSeek 贴题 + 遗忘曲线错题本）",
+  "scripts": {
+    "sync": "npx cap sync"
+  }
+}

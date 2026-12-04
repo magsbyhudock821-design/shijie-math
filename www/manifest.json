@@ -1,0 +1,17 @@
+{
+  "name": "拾阶 · 数学帮手",
+  "short_name": "拾阶数学",
+  "description": "面向 8-9 年级学生的纯数学图谱溯源与遗忘曲线错题本 App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#f6f5f0",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
